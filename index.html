@@ -1,0 +1,1254 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rincón Carmín | Portafolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+
+    <div id="intro-screen">
+        <div class="logo-intro">RINCÓN CARMÍN</div>
+        <div class="loader-bar"><div class="loader-progress"></div></div>
+    </div>
+
+    <div id="app-container">
+        <div class="bg-image"></div>
+        <button id="back-btn" onclick="goBack()"><i class="fas fa-arrow-left"></i> Atrás</button>
+
+<section id="home" class="section active">
+    <img src="assets/logo.png" alt="Logo Rincón Carmín Taller Creativo" class="home-logo" loading="lazy" decoding="async">
+    
+    <div class="home-menu">
+                <div class="menu-card" onclick="navigateTo('conoce')">
+                    <div class="card-img" style="background-image: url('assets/conocecarmin.jpg');"></div>
+                    <div class="card-content">Conoce Rincón Carmín</div>
+                </div>
+                <div class="menu-card" onclick="navigateTo('paquetes')">
+                    <div class="card-img" style="background-image: url('assets/paquetes.jpg');"></div>
+                    <div class="card-content">PAQUETES Y EMPRESAS</div>
+                </div>
+                <div class="menu-card" onclick="navigateTo('contacto')">
+                    <div class="card-img" style="background-image: url('assets/contacto.jpg');"></div>
+                    <div class="card-content">Contacto</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="conoce" class="section">
+            <div class="content-container">
+                <h2 class="section-title">Bienvenido</h2>
+                <p style="text-align: center; margin-bottom: 40px; color: #555;">
+                    En Rincón Carmín transformamos ideas en realidades tangibles. Damos color y vida a momentos especiales.
+                </p>
+                <div class="categories-grid">
+                    <div class="cat-btn" onclick="openGallery('Playeras')">
+			<img src="assets/icon/icono-playeras.svg" class="cat-custom-icon" width="40" height="40" loading="lazy" decoding="async"> Playeras</div>
+                    <div class="cat-btn" onclick="openGallery('Sudaderas')">
+			<img src="assets/icon/icono-sudaderas.svg" class="cat-custom-icon" width="40" height="40" loading="lazy" decoding="async"> Sudaderas</div>
+                    <div class="cat-btn" onclick="openGallery('Tazas')">
+			<img src="assets/icon/icono-tazas.svg" class="cat-custom-icon" width="40" height="40" loading="lazy" decoding="async"> Tazas</div>
+                    <div class="cat-btn" onclick="openGallery('Vasos y Termos')">
+			<img src="assets/icon/icono-vasosytermos.svg" class="cat-custom-icon" width="40" height="40" loading="lazy" decoding="async"> Vasos y Termos</div>
+                    <div class="cat-btn" onclick="openGallery('Llaveros')">
+			<img src="assets/icon/icono-llaveros.svg" class="cat-custom-icon" width="40" height="40" loading="lazy" decoding="async"> Llaveros</div>
+                    <div class="cat-btn" onclick="openGallery('Fundas')">
+			<img src="assets/icon/icono-funda.svg" class="cat-custom-icon" width="40" height="40" loading="lazy" decoding="async"> Fundas</div>
+                    <div class="cat-btn" onclick="openGallery('Rotulación')">
+			<img src="assets/icon/icono-rotulacion.svg" class="cat-custom-icon" width="40" height="40" loading="lazy" decoding="async"> Rotulación</div>
+	  	    <div class="cat-btn" onclick="openGallery('Stickers')">
+			<img src="assets/icon/icono-stickers.svg" class="cat-custom-icon" width="40" height="40" loading="lazy" decoding="async"> Stickers</div>
+		    <div class="cat-btn" onclick="openGallery('Publicidad')">
+			<img src="assets/icon/icono-publicidad.svg" class="cat-custom-icon" width="40" height="40" loading="lazy" decoding="async"> Publicidad</div>
+		    <div class="cat-btn" onclick="openGallery('Regalos')">
+			<img src="assets/icon/icono-regalos.svg" class="cat-custom-icon" width="40" height="40" loading="lazy" decoding="async"> Regalos</div>
+
+                </div>
+                <div class="idea-message">
+                    <h3>¿Tienes otra idea?</h3>
+                    <p>Envíanos mensaje, te apoyamos en hacerla realidad</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="section">
+            <div class="content-container">
+                <h2 class="section-title" id="gallery-title">Galería</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item" style="background-image: url('https://placehold.co/400x400/960018/white?text=Foto+1');"></div>
+                    <div class="gallery-item" style="background-image: url('https://placehold.co/400x400/333/white?text=Foto+2');"></div>
+                    <div class="gallery-item" style="background-image: url('https://placehold.co/400x400/960018/white?text=Foto+3');"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="paquetes" class="section">
+            <div class="content-container">
+                <h2 class="section-title">Paquetes</h2>
+                <div class="packages-grid">
+                    <div class="package-card">
+                        <h3>Fiestas</h3>
+                        <p>Decoración + Playeras</p>
+                        <div class="price">$1,500</div>
+                    </div>
+                    <div class="package-card">
+                        <h3>Graduaciones</h3>
+                        <p>Paquete Padrinos</p>
+                        <div class="price">$350 c/u</div>
+                    </div>
+                    <div class="package-card">
+                        <h3>Empresas</h3>
+                        <p>Identidad visual</p>
+                        <div class="price">Cotizar</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section">
+            <div class="content-container" style="text-align: center;">
+                <h2 class="section-title">Contáctanos</h2>
+                <ul class="social-list">
+                    <li><a href="#" class="social-btn"><i class="fab fa-whatsapp" style="color:#25d366;"></i> WhatsApp</a></li>
+                    <li><a href="#" class="social-btn"><i class="fab fa-facebook" style="color:#1877f2;"></i> Facebook</a></li>
+                    <li><a href="#" class="social-btn"><i class="fab fa-instagram" style="color:#E1306C;"></i> Instagram</a></li>
+                    <li><a href="#" class="social-btn"><i class="fab fa-tiktok" style="color:#000;"></i> TikTok</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <a href="https://wa.me/1234567890" target="_blank" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <script>
+        let zoomImages = [];
+        let zoomIndex = 0;
+
+        function abrirZoom(images, index){
+            zoomImages = images || [];
+            zoomIndex = index || 0;
+            const img = document.getElementById("zoomImg");
+            img.src = zoomImages[zoomIndex] || "";
+            document.getElementById("imageModal").classList.add("active");
+        }
+        function cerrarZoom(event){
+            if (event && event.target && event.target.id !== "imageModal") return;
+            document.getElementById("imageModal").classList.remove("active");
+        }
+        function zoomPrev(){
+            if (!zoomImages.length) return;
+            zoomIndex = (zoomIndex - 1 + zoomImages.length) % zoomImages.length;
+            document.getElementById("zoomImg").src = zoomImages[zoomIndex];
+        }
+        function zoomNext(){
+            if (!zoomImages.length) return;
+            zoomIndex = (zoomIndex + 1) % zoomImages.length;
+            document.getElementById("zoomImg").src = zoomImages[zoomIndex];
+        }
+        const sizeGuideColors = {
+            caballero: [
+                { name: "SALMON", hex: "#e05f6b" },
+                { name: "BLANCO", hex: "#ffffff" },
+                { name: "LAVANDA", hex: "#a987be" },
+                { name: "CARIBE", hex: "#46c5e6" },
+                { name: "MARINO", hex: "#1a2b57" },
+                { name: "VERDE BOSQUE", hex: "#354325" },
+                { name: "MARRÓN", hex: "#680025" },
+                { name: "CARBÓN", hex: "#58585b" },
+                { name: "CHOCOLATE", hex: "#55350c" },
+                { name: "ROYAL", hex: "#0d2b6f" },
+                { name: "JADE", hex: "#008b4f" },
+                { name: "LADRILLO", hex: "#851011" },
+                { name: "OLIVO", hex: "#5a4e19" },
+                { name: "NEGRO", hex: "#000000" },
+                { name: "ROJO", hex: "#d81a21" },
+                { name: "NARANJA", hex: "#f36523" },
+                { name: "TURQUESA", hex: "#0086b0" },
+                { name: "FUCSIA", hex: "#b01a7a" },
+                { name: "OCRE", hex: "#b55214" },
+                { name: "MORADO", hex: "#3d257f" },
+                { name: "LIMA", hex: "#8cc63e" },
+                { name: "DELFÍN", hex: "#364761" },
+                { name: "CANARIO", hex: "#fff16b" },
+                { name: "MANGO", hex: "#ffc20f" },
+                { name: "CORAL", hex: "#f59578" },
+                { name: "AQUA", hex: "#90d2b9" },
+                { name: "ARENA", hex: "#fff5dd" },
+                { name: "ROSA PASTEL", hex: "#fbdde3" },
+                { name: "AZUL CLARO", hex: "#c7eafe" },
+                { name: "PLATA", hex: "#c7c9ca" },
+                { name: "CELESTE", hex: "#4b6ba2" },
+                { name: "BEIGE", hex: "#cbc8b0" }
+            ],
+            dama: [
+                { name: "CANARIO", hex: "#fff16b" },
+                { name: "ROYAL", hex: "#0d2b6f" },
+                { name: "CARBÓN", hex: "#58585b" },
+                { name: "JADE", hex: "#008b4f" },
+                { name: "NEGRO", hex: "#000000" },
+                { name: "MARINO", hex: "#1a2b57" },
+                { name: "ROJO", hex: "#d81a21" },
+                { name: "TURQUESA", hex: "#0086b0" },
+                { name: "NARANJA", hex: "#f36523" },
+                { name: "FUCSIA", hex: "#b01a7a" },
+                { name: "MORADO", hex: "#3d257f" },
+                { name: "LIMA", hex: "#8cc63e" },
+                { name: "CORAL", hex: "#f59578" },
+                { name: "AQUA", hex: "#90d2b9" },
+                { name: "ROSA PASTEL", hex: "#fbdde3" },
+                { name: "AZUL CLARO", hex: "#c7eafe" },
+                { name: "BLANCO", hex: "#ffffff" }
+            ]
+        };
+        let sizeGuideSelected = { tipo: "dama", talla: "M" };
+        const sudaderaColors = {
+            sudadera: [
+                { name: "GRIS JASPE", hex: "#8a8a8a" },
+                { name: "NEGRO JASPE", hex: "#3a3a3a" },
+                { name: "LAVANDA", hex: "#a987be" },
+                { name: "ARENA", hex: "#fff5dd" },
+                { name: "ROSA PASTEL", hex: "#fbdde3" },
+                { name: "VERDE BOSQUE", hex: "#354325" },
+                { name: "MARRÓN", hex: "#680025" },
+                { name: "ROYAL", hex: "#0d2b6f" },
+                { name: "NEGRO", hex: "#000000" },
+                { name: "MARINO", hex: "#1a2b57" },
+                { name: "ROJO", hex: "#d81a21" },
+                { name: "BLANCO", hex: "#ffffff" }
+            ],
+            sueter: [
+                { name: "GRIS JASPE", hex: "#8a8a8a" },
+                { name: "NEGRO JASPE", hex: "#3a3a3a" },
+                { name: "ROYAL", hex: "#0d2b6f" },
+                { name: "NEGRO", hex: "#000000" },
+                { name: "MARINO", hex: "#1a2b57" },
+                { name: "ROJO", hex: "#d81a21" },
+                { name: "BLANCO", hex: "#ffffff" }
+            ]
+        };
+        let sudaderaSelected = { tipo: "sudadera", talla: "M" };
+
+        function renderSudaderaColors(){
+            const wrap = document.querySelector(".sudadera-guide-colors");
+            if (!wrap) return;
+            const colors = sudaderaColors[sudaderaSelected.tipo] || [];
+            wrap.innerHTML = colors
+                .map(c => {
+                    if (c.name === "GRIS JASPE") {
+                        return `<span class="size-guide-color texture" style="background-image:url('assets/texturas/gris-jaspe.jpg.jpeg');" title="${c.name}" aria-label="${c.name}"></span>`;
+                    }
+                    if (c.name === "NEGRO JASPE") {
+                        return `<span class="size-guide-color texture" style="background-image:url('assets/texturas/negro-jaspe.jpg.jpeg');" title="${c.name}" aria-label="${c.name}"></span>`;
+                    }
+                    return `<span class="size-guide-color" style="background:${c.hex};" title="${c.name}" aria-label="${c.name}"></span>`;
+                })
+                .join("");
+        }
+        function renderSizeGuideColors(){
+            const wrap = document.querySelector(".size-guide-colors");
+            if (!wrap) return;
+            const colors = sizeGuideColors[sizeGuideSelected.tipo] || [];
+            wrap.dataset.sizeType = sizeGuideSelected.tipo;
+            wrap.innerHTML = colors
+                .map(c => `<span class="size-guide-color" style="background:${c.hex};" title="${c.name}" aria-label="${c.name}"></span>`)
+                .join("");
+        }
+        function renderSizeGuideImage(){
+            const img = document.getElementById("sizeGuideImg");
+            if (!img) return;
+            img.src = `assets/tallas/${sizeGuideSelected.tipo}-${sizeGuideSelected.talla.toLowerCase()}.jpg`;
+            img.alt = `Guía ${sizeGuideSelected.tipo} ${sizeGuideSelected.talla}`;
+        }
+        function setSizeGuideTipo(tipo){
+            sizeGuideSelected.tipo = tipo;
+            document.querySelectorAll("[data-size-type]").forEach(btn => {
+                btn.classList.toggle("active", btn.dataset.sizeType === tipo);
+            });
+            renderSizeGuideColors();
+            renderSizeGuideImage();
+        }
+        function setSizeGuideTalla(talla){
+            sizeGuideSelected.talla = talla;
+            document.querySelectorAll("[data-size-talla]").forEach(btn => {
+                btn.classList.toggle("active", btn.dataset.sizeTalla === talla);
+            });
+            renderSizeGuideImage();
+        }
+        function abrirSizeGuide(){
+            document.getElementById("sizeGuideModal").classList.add("active");
+            renderSizeGuideColors();
+            renderSizeGuideImage();
+        }
+        function renderSudaderaImage(){
+            const img = document.getElementById("sudaderaGuideImg");
+            if (!img) return;
+            img.src = `assets/tallas/sudadera-${sudaderaSelected.talla.toLowerCase()}.jpg`;
+            img.alt = `Guía ${sudaderaSelected.tipo} ${sudaderaSelected.talla}`;
+        }
+        function setSudaderaTipo(tipo){
+            sudaderaSelected.tipo = tipo;
+            document.querySelectorAll("[data-sudadera-type]").forEach(btn => {
+                btn.classList.toggle("active", btn.dataset.sudaderaType === tipo);
+            });
+            renderSudaderaColors();
+            renderSudaderaImage();
+        }
+        function setSudaderaTalla(talla){
+            sudaderaSelected.talla = talla;
+            document.querySelectorAll("[data-sudadera-talla]").forEach(btn => {
+                btn.classList.toggle("active", btn.dataset.sudaderaTalla === talla);
+            });
+            renderSudaderaImage();
+        }
+        function abrirSudaderaGuide(){
+            document.getElementById("sudaderaGuideModal").classList.add("active");
+            renderSudaderaColors();
+            renderSudaderaImage();
+        }
+        function cerrarSudaderaGuide(event){
+            if (event && event.target && event.target.id !== "sudaderaGuideModal") return;
+            document.getElementById("sudaderaGuideModal").classList.remove("active");
+        }
+        function cerrarSizeGuide(event){
+            if (event && event.target && event.target.id !== "sizeGuideModal") return;
+            document.getElementById("sizeGuideModal").classList.remove("active");
+        }
+        // Pila de navegación: Guardamos los IDs reales de las secciones
+        let historyStack = ['home'];
+
+        // Carga inicial
+        window.addEventListener('load', () => {
+            setTimeout(() => {
+                document.getElementById('intro-screen').style.opacity = '0';
+                setTimeout(() => {
+                    document.getElementById('intro-screen').style.display = 'none';
+                    document.getElementById('app-container').style.display = 'block';
+                }, 800);
+            }, 2500);
+        });
+
+        // Función Principal de Navegación
+        function navigateTo(targetId) {
+            // Ocultar todas las secciones
+            document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+            
+            // Mostrar la sección destino
+            const targetSection = document.getElementById(targetId);
+            if(targetSection) {
+                targetSection.classList.add('active');
+                window.scrollTo(0,0);
+                
+                // Actualizar historial
+                if (targetId !== 'home') {
+                    historyStack.push(targetId);
+                    updateBackButton(true);
+                } else {
+                    // Si vamos al home manualmente, reiniciamos el historial
+                    historyStack = ['home'];
+                    updateBackButton(false);
+                }
+            } else {
+                console.error("No existe la sección: " + targetId);
+            }
+        }
+
+	function openGallery(category) {
+            // 1. Cambiamos el título
+            document.getElementById('gallery-title').innerText = category;
+            
+            // 2. Definimos qué fotos van en cada categoría
+            const fotos = {
+                'Playeras': ['assets/galeria/playera1.jpg', 'assets/galeria/playera2.jpg', 'assets/galeria/playera3.jpg', 'assets/galeria/playera4.jpg', 'assets/galeria/playera5.jpg', 'assets/galeria/playera6.jpg'],
+                'Sudaderas': ['assets/galeria/SUDADERAS/sudadera1.JPG', 'assets/galeria/SUDADERAS/sudadera2.JPG', 'assets/galeria/SUDADERAS/sudadera3.JPG', 'assets/galeria/SUDADERAS/sudadera4.jpg', 'assets/galeria/SUDADERAS/sudadera5.jpg', 'assets/galeria/SUDADERAS/sudadera6.jpg', 'assets/galeria/SUDADERAS/sudadera7.jpg', 'assets/galeria/SUDADERAS/sudadera8.jpg', 'assets/galeria/SUDADERAS/sudadera9.jpg'],
+                'Tazas': ['assets/galeria/TAZAS/taza1.jpg', 'assets/galeria/TAZAS/taza2.jpg', 'assets/galeria/TAZAS/taza3.jpg', 'assets/galeria/TAZAS/taza4.jpg', 'assets/galeria/TAZAS/taza5.jpg', 'assets/galeria/TAZAS/taza6.jpg'],
+                'Vasos y Termos': ['assets/galeria/VASOS Y TERMOS/vaso1.jpg', 'assets/galeria/VASOS Y TERMOS/vaso3.jpg', 'assets/galeria/VASOS Y TERMOS/vaso4.JPG', 'assets/galeria/VASOS Y TERMOS/vaso5.jpg', 'assets/galeria/VASOS Y TERMOS/vaso6.jpg', 'assets/galeria/VASOS Y TERMOS/vaso7.jpg'],
+                'Rotulación': ['assets/galeria/ROTULACIÓN/rotulo1.jpg', 'assets/galeria/ROTULACIÓN/rotulo2.jpg', 'assets/galeria/ROTULACIÓN/rotulo3.jpg', 'assets/galeria/ROTULACIÓN/rotulo4.jpg', 'assets/galeria/ROTULACIÓN/rotulo5.jpg', 'assets/galeria/ROTULACIÓN/rotulo6.jpg'],
+                'Stickers': ['assets/galeria/STICKERS/sticker1.jpg', 'assets/galeria/STICKERS/sticker2.jpg', 'assets/galeria/STICKERS/sticker3.jpg', 'assets/galeria/STICKERS/sticker4.jpg', 'assets/galeria/STICKERS/sticker5.jpg'],
+                'Publicidad': ['assets/galeria/PUBLICIDAD/publicidad1.jpg', 'assets/galeria/PUBLICIDAD/publicidad2.jpg', 'assets/galeria/PUBLICIDAD/publicidad3.jpg', 'assets/galeria/PUBLICIDAD/publicidad4.jpg', 'assets/galeria/PUBLICIDAD/publicidad5.jpg', 'assets/galeria/PUBLICIDAD/publicidad6.jpg'],
+                'Regalos': ['assets/galeria/REGALOS/regalo1.jpg', 'assets/galeria/REGALOS/regalo2.jpg', 'assets/galeria/REGALOS/regalo3.jpg', 'assets/galeria/REGALOS/regalo4.jpg', 'assets/galeria/REGALOS/regalo5.jpg', 'assets/galeria/REGALOS/regalo6.jpg'],
+                'Llaveros': ['assets/galeria/LLAVEROS/llavero1.jpg', 'assets/galeria/LLAVEROS/llavero2.jpg', 'assets/galeria/LLAVEROS/llavero3.jpg', 'assets/galeria/LLAVEROS/llavero4.jpg'],
+                'Fundas': ['assets/galeria/FUNDAS/funda1.jpg', 'assets/galeria/FUNDAS/funda2.jpg', 'assets/galeria/FUNDAS/funda3.jpg', 'assets/galeria/FUNDAS/funda4.jpg', 'assets/galeria/FUNDAS/funda5.jpg', 'assets/galeria/FUNDAS/funda6.jpg'],
+                // Agrega las demás categorías aquí siguiendo el mismo formato
+            };
+
+            // 3. Obtenemos el contenedor de la galería
+            const grid = document.querySelector('.gallery-grid');
+            grid.innerHTML = ""; // Limpiamos las fotos anteriores
+
+            // 4. Cargamos las fotos nuevas
+            const imagenesCategoria = fotos[category] || []; // Si no hay fotos, queda vacío
+
+            if (imagenesCategoria.length === 0) {
+                grid.innerHTML = "<p style='grid-column: 1/-1; text-align: center;'>Próximamente más contenido...</p>";
+            } else {
+               if(category === "Playeras"){
+                const encabezadoPlayeras = [
+            "Playera 100% algodón",
+            "Playera ",
+            "Playera ",
+            "Playera ",
+            "Playera ",
+            "Playera "];
+                        const descripcionesPlayeras = [
+            "Tejido natural, transpirable, suave e hipoalergénico, ideal para estar cómodo luciendo un diseño único.",
+            "Playera con diseño moderno y estampado minimalista.",
+            "Playera deportiva ligera perfecta para actividades físicas.",
+            "Playera edición especial con diseño exclusivo."
+        ];
+
+    let index = 0;
+
+    const container = document.createElement("div");
+    container.className = "carousel-container";
+
+    const imageWrapper = document.createElement("div");
+    imageWrapper.className = "carousel-image-wrapper";
+    const img = document.createElement("img");
+    img.src = imagenesCategoria[index];
+
+    const description = document.createElement("div");
+    description.className = "carousel-description";
+
+    description.innerHTML = `
+    <h2>${encabezadoPlayeras[index] || "Playera"}</h2>
+    <p>${descripcionesPlayeras[index] || "Descripción del producto."}</p>
+`;
+
+    img.onclick = () =>{
+        abrirZoom(imagenesCategoria, index);
+    }
+
+    const prev = document.createElement("button");
+    prev.className = "carousel-btn prev";
+    prev.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    const next = document.createElement("button");
+    next.className = "carousel-btn next";
+    next.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    prev.onclick = () =>{
+        index--;
+        if(index < 0) index = imagenesCategoria.length - 1;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+        <h2>${encabezadoPlayeras[index] || "Playera"}</h2>
+        <p>${descripcionesPlayeras[index] || "Descripción del producto."}</p>
+    `;
+    }
+
+    next.onclick = () =>{
+        index++;
+        if(index >= imagenesCategoria.length) index = 0;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+        <h2>${encabezadoPlayeras[index] || "Playera"}</h2>
+        <p>${descripcionesPlayeras[index] || "Descripción del producto."}</p>
+    `;
+    }
+
+    imageWrapper.appendChild(prev);
+    imageWrapper.appendChild(img);
+    imageWrapper.appendChild(next);
+
+    container.appendChild(imageWrapper);
+    container.appendChild(description);
+
+    const sizeGuideBtn = document.createElement("button");
+    sizeGuideBtn.className = "size-guide-btn";
+    sizeGuideBtn.type = "button";
+    sizeGuideBtn.textContent = "Ver guía de tallas";
+    sizeGuideBtn.onclick = () => abrirSizeGuide();
+
+    const playerasWrapper = document.createElement("div");
+    playerasWrapper.className = "playeras-wrapper";
+    playerasWrapper.appendChild(container);
+    playerasWrapper.appendChild(sizeGuideBtn);
+
+    grid.appendChild(playerasWrapper);
+
+} else if(category === "Sudaderas"){
+    let index = 0;
+
+    const container = document.createElement("div");
+    container.className = "carousel-container";
+
+    const imageWrapper = document.createElement("div");
+    imageWrapper.className = "carousel-image-wrapper";
+    const img = document.createElement("img");
+    img.src = imagenesCategoria[index];
+
+    const description = document.createElement("div");
+    description.className = "carousel-description";
+    description.innerHTML = `
+        <h2>Sudadera</h2>
+        <p>Tallas unisex disponibles.</p>
+    `;
+
+    img.onclick = () =>{
+        abrirZoom(imagenesCategoria, index);
+    }
+
+    const prev = document.createElement("button");
+    prev.className = "carousel-btn prev";
+    prev.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    const next = document.createElement("button");
+    next.className = "carousel-btn next";
+    next.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    prev.onclick = () =>{
+        index--;
+        if(index < 0) index = imagenesCategoria.length - 1;
+        img.src = imagenesCategoria[index];
+    }
+
+    next.onclick = () =>{
+        index++;
+        if(index >= imagenesCategoria.length) index = 0;
+        img.src = imagenesCategoria[index];
+    }
+
+    imageWrapper.appendChild(prev);
+    imageWrapper.appendChild(img);
+    imageWrapper.appendChild(next);
+
+    container.appendChild(imageWrapper);
+    container.appendChild(description);
+
+    const sizeGuideBtn = document.createElement("button");
+    sizeGuideBtn.className = "size-guide-btn";
+    sizeGuideBtn.type = "button";
+    sizeGuideBtn.textContent = "Ver guía de tallas";
+    sizeGuideBtn.onclick = () => abrirSudaderaGuide();
+
+    const sudaderaWrapper = document.createElement("div");
+    sudaderaWrapper.className = "playeras-wrapper";
+    sudaderaWrapper.appendChild(container);
+    sudaderaWrapper.appendChild(sizeGuideBtn);
+
+    grid.appendChild(sudaderaWrapper);
+
+} else if(category === "Tazas"){
+    let index = 0;
+
+    const nombresTazas = imagenesCategoria.map((url) => {
+        const match = url.match(/\/([^\/]+)\.[^.]+$/);
+        const baseName = match ? match[1] : "Taza";
+        return baseName.charAt(0).toUpperCase() + baseName.slice(1);
+    });
+
+    const frasesTazas = [
+        "Empieza tu día con una taza hecha para ti.",
+        "Cada sorbo cuenta una historia especial.",
+        "Diseño que inspira tus mejores momentos.",
+        "Tu estilo también vive en tu taza favorita.",
+        "Perfecta para regalar y sorprender con cariño.",
+        "Color, detalle y personalidad en cada cafe."
+    ];
+
+    const container = document.createElement("div");
+    container.className = "carousel-container";
+
+    const imageWrapper = document.createElement("div");
+    imageWrapper.className = "carousel-image-wrapper";
+    const img = document.createElement("img");
+    img.src = imagenesCategoria[index];
+
+    const description = document.createElement("div");
+    description.className = "carousel-description";
+    description.innerHTML = `
+        <h2>${nombresTazas[index] || "Taza"}</h2>
+        <p>${frasesTazas[index] || "Taza personalizada con estilo."}</p>
+    `;
+
+    img.onclick = () =>{
+        abrirZoom(imagenesCategoria, index);
+    }
+
+    const prev = document.createElement("button");
+    prev.className = "carousel-btn prev";
+    prev.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    const next = document.createElement("button");
+    next.className = "carousel-btn next";
+    next.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    prev.onclick = () =>{
+        index--;
+        if(index < 0) index = imagenesCategoria.length - 1;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresTazas[index] || "Taza"}</h2>
+            <p>${frasesTazas[index] || "Taza personalizada con estilo."}</p>
+        `;
+    }
+
+    next.onclick = () =>{
+        index++;
+        if(index >= imagenesCategoria.length) index = 0;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresTazas[index] || "Taza"}</h2>
+            <p>${frasesTazas[index] || "Taza personalizada con estilo."}</p>
+        `;
+    }
+
+    imageWrapper.appendChild(prev);
+    imageWrapper.appendChild(img);
+    imageWrapper.appendChild(next);
+
+    container.appendChild(imageWrapper);
+    container.appendChild(description);
+
+    const tazasWrapper = document.createElement("div");
+    tazasWrapper.className = "playeras-wrapper";
+    tazasWrapper.appendChild(container);
+
+    grid.appendChild(tazasWrapper);
+
+} else if(category === "Vasos y Termos"){
+    let index = 0;
+
+    const nombresVasos = imagenesCategoria.map((url) => {
+        const match = url.match(/\/([^\/]+)\.[^.]+$/);
+        const baseName = match ? match[1] : "Vaso";
+        return baseName.charAt(0).toUpperCase() + baseName.slice(1);
+    });
+
+    const frasesVasos = [
+        "Hidratate con estilo en cualquier momento.",
+        "Diseño práctico para acompañarte todos los días.",
+        "Tu bebida favorita, con tu toque personal.",
+        "Ideal para regalo y uso diario.",
+        "Color y personalidad para cada sorbo.",
+        "Hecho para durar y destacar."
+    ];
+
+    const container = document.createElement("div");
+    container.className = "carousel-container";
+
+    const imageWrapper = document.createElement("div");
+    imageWrapper.className = "carousel-image-wrapper";
+    const img = document.createElement("img");
+    img.src = imagenesCategoria[index];
+
+    const description = document.createElement("div");
+    description.className = "carousel-description";
+    description.innerHTML = `
+        <h2>${nombresVasos[index] || "Vaso o termo"}</h2>
+        <p>${frasesVasos[index] || "Vaso o termo personalizado con estilo."}</p>
+    `;
+
+    img.onclick = () =>{
+        abrirZoom(imagenesCategoria, index);
+    }
+
+    const prev = document.createElement("button");
+    prev.className = "carousel-btn prev";
+    prev.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    const next = document.createElement("button");
+    next.className = "carousel-btn next";
+    next.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    prev.onclick = () =>{
+        index--;
+        if(index < 0) index = imagenesCategoria.length - 1;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresVasos[index] || "Vaso o termo"}</h2>
+            <p>${frasesVasos[index] || "Vaso o termo personalizado con estilo."}</p>
+        `;
+    }
+
+    next.onclick = () =>{
+        index++;
+        if(index >= imagenesCategoria.length) index = 0;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresVasos[index] || "Vaso o termo"}</h2>
+            <p>${frasesVasos[index] || "Vaso o termo personalizado con estilo."}</p>
+        `;
+    }
+
+    imageWrapper.appendChild(prev);
+    imageWrapper.appendChild(img);
+    imageWrapper.appendChild(next);
+
+    container.appendChild(imageWrapper);
+    container.appendChild(description);
+
+    const vasosWrapper = document.createElement("div");
+    vasosWrapper.className = "playeras-wrapper";
+    vasosWrapper.appendChild(container);
+
+    grid.appendChild(vasosWrapper);
+
+} else if(category === "Rotulación"){
+    let index = 0;
+
+    const nombresRotulacion = imagenesCategoria.map((url) => {
+        const match = url.match(/\/([^\/]+)\.[^.]+$/);
+        const baseName = match ? match[1] : "Rotulación";
+        return baseName.charAt(0).toUpperCase() + baseName.slice(1);
+    });
+
+    const frasesRotulacion = [
+        "Haz visible tu marca en grande.",
+        "Impacto visual que atrae miradas.",
+        "Rotulación personalizada para tu negocio.",
+        "Comunica con estilo en cada espacio.",
+        "Diseño y presencia para destacar.",
+        "Tu idea convertida en imagen profesional."
+    ];
+
+    const container = document.createElement("div");
+    container.className = "carousel-container";
+
+    const imageWrapper = document.createElement("div");
+    imageWrapper.className = "carousel-image-wrapper";
+    const img = document.createElement("img");
+    img.src = imagenesCategoria[index];
+
+    const description = document.createElement("div");
+    description.className = "carousel-description";
+    description.innerHTML = `
+        <h2>${nombresRotulacion[index] || "Rotulación"}</h2>
+        <p>${frasesRotulacion[index] || "Rotulación personalizada con estilo."}</p>
+    `;
+
+    img.onclick = () =>{
+        abrirZoom(imagenesCategoria, index);
+    }
+
+    const prev = document.createElement("button");
+    prev.className = "carousel-btn prev";
+    prev.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    const next = document.createElement("button");
+    next.className = "carousel-btn next";
+    next.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    prev.onclick = () =>{
+        index--;
+        if(index < 0) index = imagenesCategoria.length - 1;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresRotulacion[index] || "Rotulación"}</h2>
+            <p>${frasesRotulacion[index] || "Rotulación personalizada con estilo."}</p>
+        `;
+    }
+
+    next.onclick = () =>{
+        index++;
+        if(index >= imagenesCategoria.length) index = 0;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresRotulacion[index] || "Rotulación"}</h2>
+            <p>${frasesRotulacion[index] || "Rotulación personalizada con estilo."}</p>
+        `;
+    }
+
+    imageWrapper.appendChild(prev);
+    imageWrapper.appendChild(img);
+    imageWrapper.appendChild(next);
+
+    container.appendChild(imageWrapper);
+    container.appendChild(description);
+
+    const rotulacionWrapper = document.createElement("div");
+    rotulacionWrapper.className = "playeras-wrapper";
+    rotulacionWrapper.appendChild(container);
+
+    grid.appendChild(rotulacionWrapper);
+
+} else if(category === "Stickers"){
+    let index = 0;
+
+    const nombresStickers = imagenesCategoria.map((url) => {
+        const match = url.match(/\/([^\/]+)\.[^.]+$/);
+        const baseName = match ? match[1] : "Sticker";
+        return baseName.charAt(0).toUpperCase() + baseName.slice(1);
+    });
+
+    const frasesStickers = [
+        "Pega tu estilo donde quieras.",
+        "Detalles que convierten lo común en único.",
+        "Diseño creativo para cada superficie.",
+        "Haz que tus ideas se vean increíbles.",
+        "Color y actitud en cada sticker."
+    ];
+
+    const container = document.createElement("div");
+    container.className = "carousel-container";
+
+    const imageWrapper = document.createElement("div");
+    imageWrapper.className = "carousel-image-wrapper";
+    const img = document.createElement("img");
+    img.src = imagenesCategoria[index];
+
+    const description = document.createElement("div");
+    description.className = "carousel-description";
+    description.innerHTML = `
+        <h2>${nombresStickers[index] || "Sticker"}</h2>
+        <p>${frasesStickers[index] || "Sticker personalizado con estilo."}</p>
+    `;
+
+    img.onclick = () =>{
+        abrirZoom(imagenesCategoria, index);
+    }
+
+    const prev = document.createElement("button");
+    prev.className = "carousel-btn prev";
+    prev.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    const next = document.createElement("button");
+    next.className = "carousel-btn next";
+    next.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    prev.onclick = () =>{
+        index--;
+        if(index < 0) index = imagenesCategoria.length - 1;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresStickers[index] || "Sticker"}</h2>
+            <p>${frasesStickers[index] || "Sticker personalizado con estilo."}</p>
+        `;
+    }
+
+    next.onclick = () =>{
+        index++;
+        if(index >= imagenesCategoria.length) index = 0;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresStickers[index] || "Sticker"}</h2>
+            <p>${frasesStickers[index] || "Sticker personalizado con estilo."}</p>
+        `;
+    }
+
+    imageWrapper.appendChild(prev);
+    imageWrapper.appendChild(img);
+    imageWrapper.appendChild(next);
+
+    container.appendChild(imageWrapper);
+    container.appendChild(description);
+
+    const stickersWrapper = document.createElement("div");
+    stickersWrapper.className = "playeras-wrapper";
+    stickersWrapper.appendChild(container);
+
+    grid.appendChild(stickersWrapper);
+
+} else if(category === "Publicidad"){
+    let index = 0;
+
+    const nombresPublicidad = imagenesCategoria.map((url) => {
+        const match = url.match(/\/([^\/]+)\.[^.]+$/);
+        const baseName = match ? match[1] : "Publicidad";
+        return baseName.charAt(0).toUpperCase() + baseName.slice(1);
+    });
+
+    const frasesPublicidad = [
+        "Haz que tu marca se vea en todos lados.",
+        "Impacto visual para conectar con tus clientes.",
+        "Publicidad creativa que sí llama la atención.",
+        "Tu negocio con presencia profesional.",
+        "Diseño estratégico para vender más.",
+        "Imagen poderosa para destacar tu marca."
+    ];
+
+    const container = document.createElement("div");
+    container.className = "carousel-container";
+
+    const imageWrapper = document.createElement("div");
+    imageWrapper.className = "carousel-image-wrapper";
+    const img = document.createElement("img");
+    img.src = imagenesCategoria[index];
+
+    const description = document.createElement("div");
+    description.className = "carousel-description";
+    description.innerHTML = `
+        <h2>${nombresPublicidad[index] || "Publicidad"}</h2>
+        <p>${frasesPublicidad[index] || "Publicidad personalizada para tu negocio."}</p>
+    `;
+
+    img.onclick = () =>{
+        abrirZoom(imagenesCategoria, index);
+    }
+
+    const prev = document.createElement("button");
+    prev.className = "carousel-btn prev";
+    prev.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    const next = document.createElement("button");
+    next.className = "carousel-btn next";
+    next.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    prev.onclick = () =>{
+        index--;
+        if(index < 0) index = imagenesCategoria.length - 1;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresPublicidad[index] || "Publicidad"}</h2>
+            <p>${frasesPublicidad[index] || "Publicidad personalizada para tu negocio."}</p>
+        `;
+    }
+
+    next.onclick = () =>{
+        index++;
+        if(index >= imagenesCategoria.length) index = 0;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresPublicidad[index] || "Publicidad"}</h2>
+            <p>${frasesPublicidad[index] || "Publicidad personalizada para tu negocio."}</p>
+        `;
+    }
+
+    imageWrapper.appendChild(prev);
+    imageWrapper.appendChild(img);
+    imageWrapper.appendChild(next);
+
+    container.appendChild(imageWrapper);
+    container.appendChild(description);
+
+    const publicidadWrapper = document.createElement("div");
+    publicidadWrapper.className = "playeras-wrapper";
+    publicidadWrapper.appendChild(container);
+
+    grid.appendChild(publicidadWrapper);
+
+} else if(category === "Regalos"){
+    let index = 0;
+
+    const nombresRegalos = imagenesCategoria.map((url) => {
+        const match = url.match(/\/([^\/]+)\.[^.]+$/);
+        const baseName = match ? match[1] : "Regalo";
+        return baseName.charAt(0).toUpperCase() + baseName.slice(1);
+    });
+
+    const frasesRegalos = [
+        "Regalos que se sienten especiales desde el primer vistazo.",
+        "Un detalle único para personas inolvidables.",
+        "Sorprende con algo hecho con cariño.",
+        "Diseños personalizados para momentos importantes.",
+        "Pequeños grandes detalles que dejan huella.",
+        "Regalar también es una forma de amar."
+    ];
+
+    const container = document.createElement("div");
+    container.className = "carousel-container";
+
+    const imageWrapper = document.createElement("div");
+    imageWrapper.className = "carousel-image-wrapper";
+    const img = document.createElement("img");
+    img.src = imagenesCategoria[index];
+
+    const description = document.createElement("div");
+    description.className = "carousel-description";
+    description.innerHTML = `
+        <h2>${nombresRegalos[index] || "Regalo"}</h2>
+        <p>${frasesRegalos[index] || "Regalo personalizado con estilo."}</p>
+    `;
+
+    img.onclick = () =>{
+        abrirZoom(imagenesCategoria, index);
+    }
+
+    const prev = document.createElement("button");
+    prev.className = "carousel-btn prev";
+    prev.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    const next = document.createElement("button");
+    next.className = "carousel-btn next";
+    next.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    prev.onclick = () =>{
+        index--;
+        if(index < 0) index = imagenesCategoria.length - 1;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresRegalos[index] || "Regalo"}</h2>
+            <p>${frasesRegalos[index] || "Regalo personalizado con estilo."}</p>
+        `;
+    }
+
+    next.onclick = () =>{
+        index++;
+        if(index >= imagenesCategoria.length) index = 0;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresRegalos[index] || "Regalo"}</h2>
+            <p>${frasesRegalos[index] || "Regalo personalizado con estilo."}</p>
+        `;
+    }
+
+    imageWrapper.appendChild(prev);
+    imageWrapper.appendChild(img);
+    imageWrapper.appendChild(next);
+
+    container.appendChild(imageWrapper);
+    container.appendChild(description);
+
+    const regalosWrapper = document.createElement("div");
+    regalosWrapper.className = "playeras-wrapper";
+    regalosWrapper.appendChild(container);
+
+    grid.appendChild(regalosWrapper);
+
+} else if(category === "Llaveros"){
+    let index = 0;
+
+    const nombresLlaveros = imagenesCategoria.map((url) => {
+        const match = url.match(/\/([^\/]+)\.[^.]+$/);
+        const baseName = match ? match[1] : "Llavero";
+        return baseName.charAt(0).toUpperCase() + baseName.slice(1);
+    });
+
+    const frasesLlaveros = [
+        "Un detalle pequeño con gran personalidad.",
+        "Lleva contigo un recuerdo que te haga sonreir.",
+        "Diseño único para acompañar tus llaves cada día.",
+        "El toque especial que siempre va contigo."
+    ];
+
+    const container = document.createElement("div");
+    container.className = "carousel-container";
+
+    const imageWrapper = document.createElement("div");
+    imageWrapper.className = "carousel-image-wrapper";
+    const img = document.createElement("img");
+    img.src = imagenesCategoria[index];
+
+    const description = document.createElement("div");
+    description.className = "carousel-description";
+    description.innerHTML = `
+        <h2>${nombresLlaveros[index] || "Llavero"}</h2>
+        <p>${frasesLlaveros[index] || "Llavero personalizado con estilo."}</p>
+    `;
+
+    img.onclick = () =>{
+        abrirZoom(imagenesCategoria, index);
+    }
+
+    const prev = document.createElement("button");
+    prev.className = "carousel-btn prev";
+    prev.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    const next = document.createElement("button");
+    next.className = "carousel-btn next";
+    next.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    prev.onclick = () =>{
+        index--;
+        if(index < 0) index = imagenesCategoria.length - 1;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresLlaveros[index] || "Llavero"}</h2>
+            <p>${frasesLlaveros[index] || "Llavero personalizado con estilo."}</p>
+        `;
+    }
+
+    next.onclick = () =>{
+        index++;
+        if(index >= imagenesCategoria.length) index = 0;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresLlaveros[index] || "Llavero"}</h2>
+            <p>${frasesLlaveros[index] || "Llavero personalizado con estilo."}</p>
+        `;
+    }
+
+    imageWrapper.appendChild(prev);
+    imageWrapper.appendChild(img);
+    imageWrapper.appendChild(next);
+
+    container.appendChild(imageWrapper);
+    container.appendChild(description);
+
+    const llaverosWrapper = document.createElement("div");
+    llaverosWrapper.className = "playeras-wrapper";
+    llaverosWrapper.appendChild(container);
+
+    grid.appendChild(llaverosWrapper);
+
+} else if(category === "Fundas"){
+    let index = 0;
+
+    const nombresFundas = imagenesCategoria.map((url) => {
+        const match = url.match(/\/([^\/]+)\.[^.]+$/);
+        const baseName = match ? match[1] : "Funda";
+        return baseName.charAt(0).toUpperCase() + baseName.slice(1);
+    });
+
+    const frasesFundas = [
+        "Lleva tu estilo en la mano todos los días.",
+        "Protección con Diseño que enamora a primera vista.",
+        "Tu funda, tu esencia, tu historia.",
+        "Detalles únicos para un celular con personalidad.",
+        "Hecha para destacar en cada momento.",
+        "Color, creatividad y Protección en una sola pieza."
+    ];
+
+    const container = document.createElement("div");
+    container.className = "carousel-container";
+
+    const imageWrapper = document.createElement("div");
+    imageWrapper.className = "carousel-image-wrapper";
+    const img = document.createElement("img");
+    img.src = imagenesCategoria[index];
+
+    const description = document.createElement("div");
+    description.className = "carousel-description";
+
+    description.innerHTML = `
+        <h2>${nombresFundas[index] || "Funda"}</h2>
+        <p>${frasesFundas[index] || "Diseño especial para tu funda."}</p>
+    `;
+
+    img.onclick = () =>{
+        abrirZoom(imagenesCategoria, index);
+    }
+
+    const prev = document.createElement("button");
+    prev.className = "carousel-btn prev";
+    prev.innerHTML = '<i class="fas fa-chevron-left"></i>';
+
+    const next = document.createElement("button");
+    next.className = "carousel-btn next";
+    next.innerHTML = '<i class="fas fa-chevron-right"></i>';
+
+    prev.onclick = () =>{
+        index--;
+        if(index < 0) index = imagenesCategoria.length - 1;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresFundas[index] || "Funda"}</h2>
+            <p>${frasesFundas[index] || "Diseño especial para tu funda."}</p>
+        `;
+    }
+
+    next.onclick = () =>{
+        index++;
+        if(index >= imagenesCategoria.length) index = 0;
+        img.src = imagenesCategoria[index];
+        description.innerHTML = `
+            <h2>${nombresFundas[index] || "Funda"}</h2>
+            <p>${frasesFundas[index] || "Diseño especial para tu funda."}</p>
+        `;
+    }
+
+    imageWrapper.appendChild(prev);
+    imageWrapper.appendChild(img);
+    imageWrapper.appendChild(next);
+
+    container.appendChild(imageWrapper);
+    container.appendChild(description);
+
+    const fundasWrapper = document.createElement("div");
+    fundasWrapper.className = "playeras-wrapper";
+    fundasWrapper.appendChild(container);
+
+    grid.appendChild(fundasWrapper);
+
+}else{
+
+    imagenesCategoria.forEach(url => {
+        const item = document.createElement('div');
+        item.className = 'gallery-item';
+        item.style.backgroundImage = `url('${url}')`;
+
+        item.onclick = () =>{
+            abrirZoom(imagenesCategoria, imagenesCategoria.indexOf(url));
+        }
+
+        grid.appendChild(item);
+    });
+
+}
+            }
+
+            // 5. Navegamos a la sección de galería
+            navigateTo('galeria');
+        }
+
+        // Función Botón Atrás
+        function goBack() {
+            if (historyStack.length > 1) {
+                historyStack.pop(); // Sacamos la actual
+                const previousId = historyStack[historyStack.length - 1]; // Miramos la anterior
+                
+                // Ocultar todo
+                document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+                
+                // Mostrar la anterior
+                document.getElementById(previousId).classList.add('active');
+                window.scrollTo(0,0);
+
+                // Si volvimos a home, ocultar botón
+                if (previousId === 'home') {
+                    updateBackButton(false);
+                }
+            }
+        }
+
+        function updateBackButton(show) {
+            const btn = document.getElementById('back-btn');
+            btn.style.display = show ? 'block' : 'none';
+        }
+
+    </script>
+    <div id="imageModal" class="image-modal" onclick="cerrarZoom(event)">
+        <button class="zoom-close-btn" type="button" onclick="cerrarZoom()">Cerrar</button>
+        <button class="zoom-nav zoom-prev" type="button" onclick="zoomPrev()"><i class="fas fa-chevron-left"></i></button>
+        <img id="zoomImg">
+        <button class="zoom-nav zoom-next" type="button" onclick="zoomNext()"><i class="fas fa-chevron-right"></i></button>
+    </div>
+    <div id="sizeGuideModal" class="size-guide-modal" onclick="cerrarSizeGuide(event)">
+        <div class="size-guide-card">
+            <div class="size-guide-header">
+                <button class="size-guide-tab active" type="button" data-size-type="dama" onclick="setSizeGuideTipo('dama')">Dama</button>
+                <button class="size-guide-tab" type="button" data-size-type="caballero" onclick="setSizeGuideTipo('caballero')">Caballero</button>
+            </div>
+            <div class="size-guide-sizes">
+                <button class="size-guide-size" type="button" data-size-talla="S" onclick="setSizeGuideTalla('S')">S</button>
+                <button class="size-guide-size active" type="button" data-size-talla="M" onclick="setSizeGuideTalla('M')">M</button>
+                <button class="size-guide-size" type="button" data-size-talla="L" onclick="setSizeGuideTalla('L')">L</button>
+                <button class="size-guide-size" type="button" data-size-talla="XL" onclick="setSizeGuideTalla('XL')">XL</button>
+            </div>
+            <div class="size-guide-colors-title">Colores disponibles</div>
+            <div class="size-guide-colors">
+                <span class="size-guide-color" style="background:#111;"></span>
+            </div>
+            <div class="size-guide-box">
+                <img id="sizeGuideImg" src="assets/tallas/dama-m.jpg" alt="Guía dama M">
+            </div>
+            <button class="size-guide-close" onclick="cerrarSizeGuide()">Cerrar</button>
+        </div>
+    </div>
+    <div id="sudaderaGuideModal" class="sudadera-guide-modal" onclick="cerrarSudaderaGuide(event)">
+        <div class="sudadera-guide-card">
+            <div class="sudadera-guide-header">
+                <button class="sudadera-guide-tab active" type="button" data-sudadera-type="sudadera" onclick="setSudaderaTipo('sudadera')">Sudadera</button>
+                <button class="sudadera-guide-tab" type="button" data-sudadera-type="sueter" onclick="setSudaderaTipo('sueter')">Suéter</button>
+            </div>
+            <div class="sudadera-guide-sizes-title">Tallas UNISEX</div>
+            <div class="sudadera-guide-sizes">
+                <button class="sudadera-guide-size" type="button" data-sudadera-talla="S" onclick="setSudaderaTalla('S')">S</button>
+                <button class="sudadera-guide-size active" type="button" data-sudadera-talla="M" onclick="setSudaderaTalla('M')">M</button>
+                <button class="sudadera-guide-size" type="button" data-sudadera-talla="L" onclick="setSudaderaTalla('L')">L</button>
+                <button class="sudadera-guide-size" type="button" data-sudadera-talla="XL" onclick="setSudaderaTalla('XL')">XL</button>
+            </div>
+            <div class="sudadera-guide-colors-title">Colores disponibles</div>
+            <div class="sudadera-guide-colors"></div>
+            <div class="sudadera-guide-box">
+                <img id="sudaderaGuideImg" src="assets/tallas/sudadera-m.jpg" alt="Guía sudadera M">
+            </div>
+            <button class="sudadera-guide-close" onclick="cerrarSudaderaGuide()">Cerrar</button>
+        </div>
+    </div>
+</body>
+</html>
+
